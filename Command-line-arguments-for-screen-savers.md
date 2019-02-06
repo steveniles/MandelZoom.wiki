@@ -11,4 +11,4 @@ Click Control Panel's "Settings..." button | `/c:xxxxxxx`
 Right click the screen saver in Explorer and select "Configure" | (none)
 ...where xxxxxxx is a number representing a handle to a window/control.  
 Notice that `/p` is followed by a space while `/c` is followed by a colon.  
-See [this page](https://github.com/steveniles/MandelZoom/wiki/How-to-handle-Control-Panel's-command-line-arguments) for detailed information on what to do with the passed handles.
+See [this page](https://github.com/steveniles/MandelZoom/wiki/Handling-Control-Panel's-command-line-arguments) for detailed information on what to do with the passed handles.
